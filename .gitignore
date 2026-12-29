@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Environment
+.env
+
+# Scraped outputs & downloaded media
+*.csv
+*.xlsx
+*.xls
+*.pdf
+*.jpg
+*.jpeg
+*.png
+*.rar
+*.zip
+img/
+img_without_sku/
+pdf/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

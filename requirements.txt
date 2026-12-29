@@ -1,0 +1,11 @@
+selenium
+chromedriver-binary
+webdriver-manager
+scrapy
+beautifulsoup4
+requests
+pandas
+openpyxl
+xlsxwriter
+urllib3
+python-dotenv
